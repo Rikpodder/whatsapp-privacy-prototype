@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp Privacy Control Center</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<div class="phone">
+
+    <!-- Screen 1 -->
+
+    <div class="screen active" id="screen1">
+
+        <h1>WhatsApp</h1>
+
+        <div class="emoji">🔒</div>
+
+        <h2>Your Data. Your Choice.</h2>
+
+        <p>
+            Welcome to our new Privacy Experience built according to
+            India's DPDP Act.
+        </p>
+
+        <button onclick="nextScreen(2)">
+            Get Started
+        </button>
+
+    </div>
+
+
+
+    <!-- Screen 2 -->
+
+    <div class="screen" id="screen2">
+
+        <h2>Privacy Matters</h2>
+
+        <p>
+
+            We collect only the information required to provide
+            messaging services.
+
+            You can manage every permission whenever you want.
+
+        </p>
+
+        <button onclick="nextScreen(3)">
+            Continue
+        </button>
+
+    </div>
+
+
+
+
+    <!-- Screen 3 -->
+
+    <div class="screen" id="screen3">
+
+        <h2>Manage Permissions</h2>
+
+        <div class="card">
+
+            <label>
+                <input type="checkbox" checked>
+                Contacts
+            </label>
+
+        </div>
+
+        <div class="card">
+
+            <label>
+                <input type="checkbox" checked>
+                Camera
+            </label>
+
+        </div>
+
+        <div class="card">
+
+            <label>
+                <input type="checkbox" checked>
+                Microphone
+            </label>
+
+        </div>
+
+        <div class="card">
+
+            <label>
+                <input type="checkbox">
+                Location
+            </label>
+
+        </div>
+
+        <div class="card">
+
+            <label>
+                <input type="checkbox">
+                Analytics
+            </label>
+
+        </div>
+
+        <div class="card">
+
+            <label>
+                <input type="checkbox">
+                Personalized Features
+            </label>
+
+        </div>
+
+        <button onclick="nextScreen(4)">
+            Continue
+        </button>
+
+    </div>
+
+
+
+
+    <!-- Screen 4 -->
+
+    <div class="screen" id="screen4">
+
+        <h2>Consent Summary</h2>
+
+        <ul>
+
+            <li>✅ Contacts Enabled</li>
+
+            <li>✅ Camera Enabled</li>
+
+            <li>✅ Microphone Enabled</li>
+
+            <li>❌ Analytics Disabled</li>
+
+            <li>❌ Location Disabled</li>
+
+        </ul>
+
+        <button onclick="nextScreen(5)">
+            Finish Setup
+        </button>
+
+    </div>
+
+
+
+
+
+    <!-- Screen 5 -->
+
+    <div class="screen" id="screen5">
+
+    <h2>Privacy Dashboard</h2>
+
+    <p class="small">Manage your data and privacy controls</p>
+
+    <div class="card" onclick="nextScreen(6)">
+        📥 Download My Data
+    </div>
+
+    <div class="card" onclick="nextScreen(6)">
+        🗑 Delete My Data
+    </div>
+
+    <div class="card" onclick="nextScreen(3)">
+        ⚙ Manage Permissions
+    </div>
+
+    <div class="card">
+        🧾 Consent History
+    </div>
+
+    <button onclick="nextScreen(1)">
+        Back to Home
+    </button>
+
+</div>
+
+
+
+
+
+    <!-- Screen 6 -->
+
+    <div class="screen" id="screen6">
+
+        <h2>Manage Your Data</h2>
+
+        <p>
+
+            Your request will be securely processed according to
+            the Digital Personal Data Protection Act.
+
+        </p>
+
+        <button onclick="nextScreen(7)">
+            Confirm Request
+        </button>
+
+    </div>
+
+
+
+
+
+    <!-- Screen 7 -->
+
+    <div class="screen" id="screen7">
+
+        <div class="emoji">
+            ✅
+        </div>
+
+        <h2>Success!</h2>
+
+        <p>
+
+            Your privacy request has been submitted successfully.
+
+        </p>
+
+        <button onclick="nextScreen(5)">
+            Back to Dashboard
+        </button>
+
+    </div>
+
+
+</div>
+
+</body>
+
+</html>
